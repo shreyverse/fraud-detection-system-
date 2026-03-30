@@ -1,0 +1,24 @@
+# --- Dependencies & installs ---
+node_modules/
+
+# --- Java build output ---
+standalone-server/out/
+**/target/
+*.class
+sources.txt
+
+# --- Frontend build ---
+dist/
+*.local
+
+# --- IDE / OS ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Logs & env ---
+*.log
+.env
+.env.*
